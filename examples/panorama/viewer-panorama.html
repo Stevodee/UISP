@@ -387,6 +387,13 @@ async function init(){
     const res = await fetch('scene.json');
     if(!res.ok) throw new Error(`scene.json responded with HTTP ${res.status}`);
     const data = await res.json();
+    for (const m of data.media || []) {
+      if (m.descriptor) {
+        const dres = await fetch(m.descriptor);
+        if (!dres.ok) throw new Error(`descriptor responded with HTTP ${dres.status}`);
+        m.sources = (await dres.json()).sources;
+      }
+    }
     await Scene.load(data);
   } catch (err) {
     console.error(err);

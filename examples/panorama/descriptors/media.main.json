@@ -1,0 +1,10 @@
+{
+  "specVersion": "0.4",
+  "id": "media.main",
+  "type": "panorama",
+  "sources": {
+    "thumb": "https://ik.imagekit.io/jydzbhzdv/3840x1920/IMG_20260913_233615_00_021_PureShot.jpg?tr=w-960,h-480",
+    "mobile": "https://ik.imagekit.io/jydzbhzdv/3840x1920/IMG_20260913_233615_00_021_PureShot.jpg?tr=w-1920,h-960",
+    "full": "https://ik.imagekit.io/jydzbhzdv/3840x1920/IMG_20260913_233615_00_021_PureShot.jpg"
+  }
+}

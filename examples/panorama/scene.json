@@ -6,11 +6,7 @@
       "id": "media.main",
       "type": "panorama",
       "src": "https://ik.imagekit.io/jydzbhzdv/3840x1920/IMG_20260913_233615_00_021_PureShot.jpg",
-      "sources": {
-        "thumb": "https://ik.imagekit.io/jydzbhzdv/3840x1920/IMG_20260913_233615_00_021_PureShot.jpg?tr=w-960,h-480",
-        "mobile": "https://ik.imagekit.io/jydzbhzdv/3840x1920/IMG_20260913_233615_00_021_PureShot.jpg?tr=w-1920,h-960",
-        "full": "https://ik.imagekit.io/jydzbhzdv/3840x1920/IMG_20260913_233615_00_021_PureShot.jpg"
-      }
+      "descriptor": "descriptors/media.main.json"
     }
   ],
   "objects": [
@@ -18,10 +14,18 @@
       "id": "obj.test-0",
       "label": "Test marker",
       "type": "instrument",
-      "location": { "yaw": 0, "pitch": 0 },
+      "location": {
+        "yaw": 0,
+        "pitch": 0
+      },
       "description": "Placed at center to confirm markers render at all.",
-      "tags": ["test"],
-      "actions": ["highlight", "showAnnotation"]
+      "tags": [
+        "test"
+      ],
+      "actions": [
+        "highlight",
+        "showAnnotation"
+      ]
     }
   ]
 }
