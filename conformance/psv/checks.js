@@ -10,9 +10,19 @@
     const scene = await (await fetch(new URL(file, dir))).json();
     const media = await Promise.all((scene.media ?? []).map(async (m) => {
       const d = await (await fetch(new URL(m.descriptor, dir))).json();
-      const sources = Object.fromEntries(
-        Object.entries(d.sources).map(([t, rel]) => [t, new URL(rel, dir).href])
-      );
+      const abs = (rel) => new URL(rel, dir).href;
+      if (d.tiles) {
+        return {
+          id: m.id, type: m.type, projection: 'equirectangular', orientation: null,
+          delivery: {
+            tiles: {
+              base: abs(d.tiles.base),
+              levels: d.tiles.levels.map((l) => ({ ...l, path: dir.href + l.path })),
+            },
+          },
+        };
+      }
+      const sources = Object.fromEntries(Object.entries(d.sources).map(([t, rel]) => [t, abs(rel)]));
       return { id: m.id, type: m.type, projection: 'equirectangular', orientation: null, delivery: { sources } };
     }));
     return { scene, media };

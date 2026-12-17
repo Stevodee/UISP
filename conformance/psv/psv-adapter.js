@@ -89,17 +89,19 @@
       for (const id of objects.keys()) syncMarker(id);
     }
 
-    function ensureViewer(src) {
-      if (psv) return psv.setPanorama(src);
-      psv = new Viewer({
+    function ensureViewer(panorama, tiled) {
+      if (psv) return psv.setPanorama(panorama);
+      const options = {
         container: host,
-        panorama: src,
+        panorama,
         navbar: false,
         plugins: [MarkersPlugin],
         defaultZoomLvl: 50,
         minFov: MIN_FOV,
         maxFov: MAX_FOV,
-      });
+      };
+      if (tiled) options.adapter = global.PhotoSphereViewer.EquirectangularTilesAdapter;
+      psv = new Viewer(options);
       markers = psv.getPlugin(MarkersPlugin);
       return new Promise((resolve, reject) => {
         psv.addEventListener('ready', () => resolve(), { once: true });
@@ -146,7 +148,16 @@
         const my = ++seq;
         loads += 1;
         const id = media.id;
-        const src = media.delivery?.sources?.full;
+        const d = media.delivery ?? {};
+        const tiled = !!d.tiles;
+        const panorama = tiled
+          ? {
+              baseUrl: d.tiles.base,
+              levels: d.tiles.levels.map(({ zoomRange, width, cols, rows }) => ({ zoomRange, width, cols, rows })),
+              tileUrl: (col, row, level) =>
+                d.tiles.levels[level].path.replace('{row}', row).replace('{col}', col),
+            }
+          : d.sources?.full;
 
         // A newer load cancels this one, even if PSV never settles the older promise.
         if (cancelPending) cancelPending();
@@ -156,8 +167,8 @@
         cancelPending = cancel;
 
         try {
-          if (!src) throw Object.assign(new Error('no full source'), { code: 'unsupported' });
-          await Promise.race([ensureViewer(src), cancelled]);
+          if (!panorama) throw Object.assign(new Error('no full source'), { code: 'unsupported' });
+          await Promise.race([ensureViewer(panorama, tiled), cancelled]);
         } catch (e) {
           if (e && e.code === 'superseded') throw e;
           const code = e?.code || 'load-failed';

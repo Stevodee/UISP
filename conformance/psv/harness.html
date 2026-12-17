@@ -6,12 +6,30 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/core@5.7.1/index.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/markers-plugin@5.7.1/index.css">
   <style>html,body{margin:0;height:100%} #stage{position:fixed;inset:0}</style>
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "@photo-sphere-viewer/core": "https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/core@5.7.1/index.module.js",
+      "@photo-sphere-viewer/markers-plugin": "https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/markers-plugin@5.7.1/index.module.js",
+      "@photo-sphere-viewer/equirectangular-tiles-adapter": "https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/equirectangular-tiles-adapter@5.7.1/index.module.js"
+    }
+  }
+  </script>
 </head>
 <body>
   <div id="stage"></div>
   <script type="module">
-    import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.module.js';
-    window.THREE = THREE;
+    import * as Core from '@photo-sphere-viewer/core';
+    import * as Markers from '@photo-sphere-viewer/markers-plugin';
+    import * as Tiles from '@photo-sphere-viewer/equirectangular-tiles-adapter';
+
+    // psv-adapter.js and checks.js read these globals.
+    window.PhotoSphereViewer = {
+      Viewer: Core.Viewer,
+      MarkersPlugin: Markers.MarkersPlugin,
+      EquirectangularTilesAdapter: Tiles.EquirectangularTilesAdapter,
+    };
 
     const load = (src) => new Promise((res, rej) => {
       const s = document.createElement('script');
@@ -21,8 +39,6 @@
       document.head.appendChild(s);
     });
 
-    await load('https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/core@5.7.1/index.js');
-    await load('https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/markers-plugin@5.7.1/index.js');
     await load('psv-adapter.js');
     await load('checks.js');
   </script>
