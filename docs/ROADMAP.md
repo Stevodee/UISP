@@ -121,8 +121,8 @@ Work in order:
    the default theme and the test theme.
 7. Production multi-tier image pipeline (Make.com scenario to bake and upload
    tiers). Currently manual or simulated.
-8. Resolve the `wireInteractions()` / `scene.json` loading issue noted in the
-   `panorama-proto` debugging notes.
+8. The mobile tier URL (chained ImageKit crop transform) returns 404. It predates the descriptor move. 
+    Fix by producing real tier files in the production pipeline.
 
 ---
 
