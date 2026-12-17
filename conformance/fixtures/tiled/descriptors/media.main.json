@@ -1,0 +1,13 @@
+{
+  "specVersion": "0.4",
+  "id": "media.main",
+  "type": "panorama",
+  "tiles": {
+    "base": "media/thumb/base.jpg",
+    "levels": [
+      { "tier": "thumb",  "zoomRange": [0, 40],   "width": 960,  "height": 480,  "cols": 4, "rows": 2, "path": "media/thumb/{row}_{col}.jpg" },
+      { "tier": "mobile", "zoomRange": [40, 75],  "width": 1920, "height": 960,  "cols": 8, "rows": 4, "path": "media/mobile/{row}_{col}.jpg" },
+      { "tier": "full",   "zoomRange": [75, 100], "width": 3840, "height": 1920, "cols": 8, "rows": 4, "path": "media/full/{row}_{col}.jpg" }
+    ]
+  }
+}
