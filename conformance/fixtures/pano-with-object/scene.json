@@ -1,0 +1,24 @@
+{
+  "specVersion": "0.4",
+  "id": "fixture.pano-with-object",
+  "title": "Panorama with one object",
+  "media": [
+    {
+      "id": "media.main",
+      "type": "panorama",
+      "descriptor": "descriptors/media.main.json"
+    }
+  ],
+  "objects": [
+    {
+      "id": "obj.marker-90",
+      "label": "Fixture marker",
+      "type": "instrument",
+      "location": { "yaw": 90, "pitch": 0 },
+      "description": "Fixed object at yaw 90, pitch 0, for putObject, highlight and panel tests.",
+      "tags": ["fixture"],
+      "actions": ["highlight", "showAnnotation"]
+    }
+  ],
+  "links": []
+}

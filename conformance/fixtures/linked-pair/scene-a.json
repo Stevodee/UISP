@@ -1,0 +1,28 @@
+{
+  "specVersion": "0.4",
+  "id": "fixture.linked-a",
+  "title": "Linked pair, scene A",
+  "media": [
+    { "id": "media.a", "type": "panorama", "descriptor": "descriptors/media-a.json" }
+  ],
+  "objects": [
+    {
+      "id": "obj.to-b",
+      "label": "Go to B",
+      "type": "navigation",
+      "location": { "yaw": 0, "pitch": 0 },
+      "description": "Link to scene B, returnable, with an arrival view.",
+      "tags": ["fixture"],
+      "actions": ["goto"],
+      "links": [
+        {
+          "id": "link.a-to-b",
+          "target": { "type": "scene", "id": "fixture.linked-b" },
+          "returnable": true,
+          "arrival": { "yaw": 180, "pitch": 0 }
+        }
+      ]
+    }
+  ],
+  "links": []
+}

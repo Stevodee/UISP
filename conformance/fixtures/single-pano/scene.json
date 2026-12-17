@@ -1,0 +1,10 @@
+{
+  "specVersion": "0.4",
+  "id": "fixture.single-pano",
+  "title": "Single panorama",
+  "media": [
+    { "id": "media.main", "type": "panorama", "descriptor": "descriptors/media.main.json" }
+  ],
+  "objects": [],
+  "links": []
+}

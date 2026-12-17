@@ -1,0 +1,14 @@
+{
+  "specVersion": "0.4",
+  "id": "fixture.linked-b",
+  "title": "Linked pair, scene B",
+  "media": [
+    {
+      "id": "media.b",
+      "type": "panorama",
+      "descriptor": "descriptors/media-b.json"
+    }
+  ],
+  "objects": [],
+  "links": []
+}

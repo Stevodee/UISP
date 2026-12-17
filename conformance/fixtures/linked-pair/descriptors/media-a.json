@@ -1,0 +1,10 @@
+{
+  "specVersion": "0.4",
+  "id": "media.a",
+  "type": "panorama",
+  "sources": {
+    "thumb": "media/a.jpg",
+    "mobile": "media/a.jpg",
+    "full": "media/a.jpg"
+  }
+}
