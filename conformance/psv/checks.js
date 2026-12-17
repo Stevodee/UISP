@@ -281,6 +281,21 @@
       },
     },
     {
+      name: 'tiled fixture: loads and first tile is reachable',
+      run: async (theme) => {
+        const a = mount(theme);
+        try {
+          const { media } = await loadScene('tiled', 'scene.json');
+          const r = await a.loadMedia(media[0], {});
+          assert(r.ready === true, JSON.stringify(r));
+          const lvl = media[0].delivery.tiles.levels[0];
+          const url = lvl.path.replace('{row}', 0).replace('{col}', 0);
+          const res = await fetch(url);
+          assert(res.ok, `tile 0_0 HTTP ${res.status}`);
+        } finally { a.dispose(); }
+      },
+    },
+    {
       name: 'declared capabilities: tiled fixture',
       run: async () => {
         if (!window.PSV_ADAPTER_INFO.capabilities?.tiles) throw new Skip('tiles not declared by adapter');
