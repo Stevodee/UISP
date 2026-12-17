@@ -119,9 +119,9 @@ Markers are keyed by object type, with a `default` for types not listed.
 
 ```json
 "markers": {
-  "default": { "shape": "dot", "size": 14, "fill": "markerFill", "stroke": "markerStroke" },
-  "artefact": { "shape": "ring", "size": 18, "fill": "accent", "stroke": "markerStroke", "icon": null },
-  "info": { "shape": "pill", "size": 22, "fill": "surface", "stroke": "accent", "icon": "info" }
+  "default": { "shape": "dot", "size": 14, "fill": "color.markerFill", "stroke": "color.markerStroke" },
+  "artefact": { "shape": "ring", "size": 18, "fill": "color.accent", "stroke": "color.markerStroke", "icon": null },
+  "info": { "shape": "pill", "size": 22, "fill": "color.surface", "stroke": "color.accent", "icon": "info" }
 }
 ```
 
@@ -173,8 +173,8 @@ theme controls only layout.
   "position": "side",
   "width": 360,
   "maxHeight": 0.6,
-  "background": "surface",
-  "text": "text",
+  "background": "color.surface",
+  "text": "color.text",
   "typeScale": "body"
 }
 ```
