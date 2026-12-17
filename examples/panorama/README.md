@@ -6,13 +6,7 @@ coordinate copy, and the full marker popup (re-center, copy link, close).
 
 ## Known placeholder — fix after Make.com pipeline runs
 
-`scene.json`'s `sources.thumb` and `sources.mobile` are NOT real files
-yet — they're the single uploaded original with ImageKit resize params
-chained on, faked for testing since the Make.com pipeline hasn't
-produced genuine separate tiles yet. Once it has, swap these two URLs
-for the real `/panos/960x480/...` and `/panos/1920x960/...` files.
-`sources.full` is already the real uploaded original — no change needed
-there.
+The tier URLs for this scene live in descriptors/media.main.json. thumb and mobile are simulated with chained ImageKit transforms and are not real files. full is the real uploaded original.
 
 ## Not yet built
 
