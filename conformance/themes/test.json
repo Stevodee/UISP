@@ -22,5 +22,23 @@
     "default": { "shape": "ring", "size": 24, "fill": "color.markerFill", "stroke": "color.markerStroke" },
     "instrument": { "shape": "dot", "size": 10, "fill": "color.accent", "stroke": "color.markerStroke", "icon": null },
     "navigation": { "shape": "label", "size": 30, "fill": "color.surface", "stroke": "color.accent", "icon": null, "label": "below" }
+  },
+  "transitions": {
+    "crossfade": { "duration": 600, "easing": "linear" },
+    "arrive": { "duration": 1000, "easing": "ease-in" },
+    "marker-fade": { "duration": 300, "easing": "ease-in-out" },
+    "highlight": { "duration": 200, "easing": "linear" }
+  },
+  "panels": {
+    "position": "bottom",
+    "width": 320,
+    "maxHeight": 0.4,
+    "background": "color.surface",
+    "text": "color.text",
+    "typeScale": "title"
+  },
+  "reducedMotion": {
+    "transitions": "instant",
+    "allowFade": false
   }
 }
