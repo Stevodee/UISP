@@ -285,15 +285,20 @@ Conformance hooks
 
 Some assertions need to observe renderer state the operations don't expose. An adapter that wants to be checked against them provides a probe object with these optional methods:
 
-visualCount(id) → number of visuals for an object id (0 or 1)
-isVisible(id) → whether the object is inside the current view
-isHighlighted(id) → whether the object is highlighted
-hitArea(id) → hit area in screen pixels at the current view
-panel() → the content last passed to setPanel, or null
-mediaLoads() → number of media fetches started
-readyEvents() → media ids for which media-ready was emitted
+- visualCount(id) → number of visuals for an object id (0 or 1)
+- isVisible(id) → whether the object is inside the current view
+- isHighlighted(id) → whether the object is highlighted
+- hitArea(id) → hit area in screen pixels at the current view
+- panel() → the content last passed to setPanel, or null
+- mediaLoads() → number of media fetches started
+- readyEvents() → media ids for which media-ready was emitted
+- `animateCount()` → number of animations the adapter has started, used to check that none run under reduced motion
 
 The conformance runner skips any assertion whose probe method is missing, and reports it as skipped rather than passed. Probe methods are for testing only and are not part of the operations surface.
+
+Transition `duration` in the theme is a hint, not a requirement. An adapter may approximate it with its own timing, for example a speed-based animation that does not match the stated milliseconds. Two things are required regardless of timing: under reduced motion the adapter must run no motion, and every named transition must emit `transition-done` once it finishes.
+
+Tiled media (`tiles: true`) is not yet covered by the conformance suite. An adapter that declares tiles is currently tested only on untiled fixtures. A tiled fixture is planned but not yet written.
 
 ### Fixtures
 
