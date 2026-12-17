@@ -1,0 +1,26 @@
+{
+  "themeSpec": "0.1",
+  "id": "theme_default",
+  "title": "Default",
+  "tokens": {
+    "color": {
+      "surface": "#15130f",
+      "text": "#f4eee2",
+      "accent": "#d9a441",
+      "markerFill": "#d9a441",
+      "markerStroke": "#15130f",
+      "focus": "#ffffff"
+    },
+    "type": {
+      "family": "system-sans",
+      "scale": { "label": 14, "body": 16, "title": 22 }
+    },
+    "space": { "xs": 4, "sm": 8, "md": 16, "lg": 24 },
+    "radius": { "sm": 4, "md": 10 }
+  },
+  "markers": {
+    "default": { "shape": "dot", "size": 14, "fill": "color.markerFill", "stroke": "color.markerStroke" },
+    "instrument": { "shape": "ring", "size": 18, "fill": "color.accent", "stroke": "color.markerStroke", "icon": null },
+    "navigation": { "shape": "pill", "size": 22, "fill": "color.surface", "stroke": "color.accent", "icon": null, "label": "above" }
+  }
+}

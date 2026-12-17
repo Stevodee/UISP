@@ -136,6 +136,8 @@ Markers are keyed by object type, with a `default` for types not listed.
 is set by the core and the adapter, with a minimum size enforced by the floors
 below. A marker's size can change with the theme; its hit area cannot.
 
+Token references in `fill`, `stroke` and `size` are full paths from the theme root, such as `color.accent`.
+
 ---
 
 ## Transitions
@@ -235,6 +237,8 @@ The loader validates a theme in this order:
 6. Produce the resolved theme. This is the only form passed to any renderer.
 
 The loader never modifies the source file.
+
+The default theme file in `conformance/themes/default.json` is the reference for fallback values.
 
 ---
 

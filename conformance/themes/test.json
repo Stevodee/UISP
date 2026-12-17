@@ -1,0 +1,26 @@
+{
+  "themeSpec": "0.1",
+  "id": "theme_test",
+  "title": "Test, contrasting",
+  "tokens": {
+    "color": {
+      "surface": "#f7f7f2",
+      "text": "#101010",
+      "accent": "#1f5fbf",
+      "markerFill": "#ff3b30",
+      "markerStroke": "#ffffff",
+      "focus": "#000000"
+    },
+    "type": {
+      "family": "system-serif",
+      "scale": { "label": 18, "body": 20, "title": 28 }
+    },
+    "space": { "xs": 2, "sm": 6, "md": 12, "lg": 20 },
+    "radius": { "sm": 0, "md": 2 }
+  },
+  "markers": {
+    "default": { "shape": "ring", "size": 24, "fill": "color.markerFill", "stroke": "color.markerStroke" },
+    "instrument": { "shape": "dot", "size": 10, "fill": "color.accent", "stroke": "color.markerStroke", "icon": null },
+    "navigation": { "shape": "label", "size": 30, "fill": "color.surface", "stroke": "color.accent", "icon": null, "label": "below" }
+  }
+}
