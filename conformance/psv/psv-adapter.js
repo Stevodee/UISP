@@ -14,7 +14,7 @@
     name: 'psv',
     version: '5.7.1-adapter-0.1',
     contractVersion: '0.2',
-    capabilities: { tiles: false },
+    capabilities: { tiles: true },
   };
 
   global.createPsvAdapter = function (parent) {

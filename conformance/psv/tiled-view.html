@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Tiled fixture viewer</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/core@5.7.1/index.css">
+  <style>html,body{margin:0;height:100%;background:#000} #psv{position:fixed;inset:0}</style>
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "@photo-sphere-viewer/core": "https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/core@5.7.1/index.module.js",
+      "@photo-sphere-viewer/equirectangular-tiles-adapter": "https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/equirectangular-tiles-adapter@5.7.1/index.module.js"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="psv"></div>
+  <script type="module">
+    import { Viewer } from '@photo-sphere-viewer/core';
+    import { EquirectangularTilesAdapter } from '@photo-sphere-viewer/equirectangular-tiles-adapter';
+
+    const dir = '../fixtures/tiled/';
+    const levels = [
+      { zoomRange: [0, 40],   width: 960,  cols: 4, rows: 2, path: 'media/thumb/{row}_{col}.jpg' },
+      { zoomRange: [40, 75],  width: 1920, cols: 8, rows: 4, path: 'media/mobile/{row}_{col}.jpg' },
+      { zoomRange: [75, 100], width: 3840, cols: 8, rows: 4, path: 'media/full/{row}_{col}.jpg' },
+    ];
+
+    new Viewer({
+      container: document.getElementById('psv'),
+      adapter: EquirectangularTilesAdapter,
+      panorama: {
+        baseUrl: dir + 'media/thumb/base.jpg',
+        levels: levels.map(({ zoomRange, width, cols, rows }) => ({ zoomRange, width, cols, rows })),
+        tileUrl: (col, row, level) =>
+          dir + levels[level].path.replace('{row}', row).replace('{col}', col),
+      },
+      navbar: true,
+      defaultZoomLvl: 0,
+    });
+  </script>
+</body>
+</html>
