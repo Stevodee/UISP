@@ -281,6 +281,19 @@ adapter only receives instructions.
 Every adapter must pass the conformance suite before use in a published page.
 The suite runs once with the default theme and once with a second test theme
 that changes every token, transition and marker style.
+Conformance hooks
+
+Some assertions need to observe renderer state the operations don't expose. An adapter that wants to be checked against them provides a probe object with these optional methods:
+
+visualCount(id) → number of visuals for an object id (0 or 1)
+isVisible(id) → whether the object is inside the current view
+isHighlighted(id) → whether the object is highlighted
+hitArea(id) → hit area in screen pixels at the current view
+panel() → the content last passed to setPanel, or null
+mediaLoads() → number of media fetches started
+readyEvents() → media ids for which media-ready was emitted
+
+The conformance runner skips any assertion whose probe method is missing, and reports it as skipped rather than passed. Probe methods are for testing only and are not part of the operations surface.
 
 ### Fixtures
 
