@@ -186,6 +186,10 @@ the adapter.
 
 Releases everything. Safe to call more than once.
 
+### `Choosing a representation()`
+
+A panorama's descriptor may carry a whole image (sources), tiles (tiles), or both. A renderer uses tiles when it supports them and the descriptor has them. Otherwise it uses sources.full. A renderer that does not support tiles must still show the whole image, and the conformance suite checks this for every adapter. A descriptor that carries only tiles, with no whole image, is valid only for adapters that declare tiles: true.
+
 ---
 
 ## Events (adapter to core)
