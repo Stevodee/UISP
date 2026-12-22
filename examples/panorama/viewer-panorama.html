@@ -401,9 +401,17 @@ async function init(){
     if(!res.ok) throw new Error(`scene.json responded with HTTP ${res.status}`);
     const data = await res.json();
     if (USE_8K_TILES) {
-      const tr = await fetch('../../conformance/fixtures/panorama-8k/descriptors/media.live.json');
-      if (!tr.ok) throw new Error(`8K tile descriptor responded with HTTP ${tr.status}`);
-      data.media[0].tiles = (await tr.json()).tiles;
+      const capName = new URLSearchParams(location.search).get('capture');
+      if (capName !== null) {
+        if (!/^[A-Za-z0-9_]+$/.test(capName)) throw new Error('capture name has invalid characters');
+        const cr = await fetch(`../../captures/${capName}.json`);
+        if (!cr.ok) throw new Error(`capture ${capName} responded with HTTP ${cr.status}`);
+        data.media[0].tiles = (await cr.json()).tiles;
+      } else {
+        const tr = await fetch('../../conformance/fixtures/panorama-8k/descriptors/media.live.json');
+        if (!tr.ok) throw new Error(`8K tile descriptor responded with HTTP ${tr.status}`);
+        data.media[0].tiles = (await tr.json()).tiles;
+      }
     }
     for (const m of data.media || []) {
       if (m.descriptor) {
