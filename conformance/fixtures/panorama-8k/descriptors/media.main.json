@@ -1,0 +1,11 @@
+{
+  "specVersion": "0.4",
+  "id": "media.main",
+  "type": "panorama",
+  "tiles": {
+    "base": "media/base.jpg",
+    "levels": [
+      { "tier": "8k", "zoomRange": [0, 100], "width": 8192, "height": 4096, "cols": 16, "rows": 8, "path": "media/tiles/{row}_{col}.jpg" }
+    ]
+  }
+}

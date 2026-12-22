@@ -1,0 +1,10 @@
+{
+  "specVersion": "0.4",
+  "id": "fixture.panorama-8k",
+  "title": "Panorama, 8K source",
+  "media": [
+    { "id": "media.main", "type": "panorama", "descriptor": "descriptors/media.main.json" }
+  ],
+  "objects": [],
+  "links": []
+}

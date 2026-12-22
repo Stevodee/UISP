@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>8K live tiles, placement check</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/core@5.7.1/index.css">
+  <style>html,body{margin:0;height:100%;background:#000} #psv{position:fixed;inset:0}</style>
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "@photo-sphere-viewer/core": "https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/core@5.7.1/index.module.js",
+      "@photo-sphere-viewer/equirectangular-tiles-adapter": "https://cdn.jsdelivr.net/npm/@photo-sphere-viewer/equirectangular-tiles-adapter@5.7.1/index.module.js"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="psv"></div>
+  <script type="module">
+    import { Viewer } from '@photo-sphere-viewer/core';
+    import { EquirectangularTilesAdapter } from '@photo-sphere-viewer/equirectangular-tiles-adapter';
+
+    const d = await (await fetch('../fixtures/panorama-8k/descriptors/media.live.json')).json();
+    const level = d.tiles.levels[0];
+
+    new Viewer({
+      container: document.getElementById('psv'),
+      adapter: EquirectangularTilesAdapter,
+      panorama: {
+        baseUrl: d.tiles.base,
+        levels: [{ zoomRange: level.zoomRange, width: level.width, cols: level.cols, rows: level.rows }],
+        tileUrl: (col, row) => level.path.replace('{row}', row).replace('{col}', col),
+      },
+      navbar: true,
+      defaultZoomLvl: 0,
+    });
+  </script>
+</body>
+</html>
