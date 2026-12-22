@@ -153,6 +153,7 @@ function makeTileUrl(sources) {
   };
 }
 
+const USE_8K_TILES = true; // 8K tile set from ImageKit; false = whole image
 const annEl = document.getElementById('annotation');
 const listEl = document.getElementById('catalog-list');
 const searchEl = document.getElementById('search');
@@ -182,12 +183,23 @@ const Scene = {
 
       const media = data.media[0];
       const USE_CROP_TILES = false; // crop tiles 404 on ImageKit; keep off until real tiles exist
+      const use8k = USE_8K_TILES && !!media.tiles;
       const usesTiles = USE_CROP_TILES && !!media.sources;
 
       psv = new Viewer({
         container: document.getElementById('psv'),
-        adapter: usesTiles ? EquirectangularTilesAdapter : undefined,
-        panorama: usesTiles
+        adapter: (use8k || usesTiles) ? EquirectangularTilesAdapter : undefined,
+        panorama: use8k
+          ? {
+              baseUrl: media.tiles.base,
+              levels: media.tiles.levels.map(function (l) {
+                return { zoomRange: l.zoomRange, width: l.width, cols: l.cols, rows: l.rows };
+              }),
+              tileUrl: function (col, row) {
+                return media.tiles.levels[0].path.replace('{row}', row).replace('{col}', col);
+              },
+            }
+          : usesTiles
           ? {
               baseUrl: media.sources.thumb,
               levels: TILE_LEVELS.map(function (l) {
@@ -388,6 +400,11 @@ async function init(){
     const res = await fetch('scene.json');
     if(!res.ok) throw new Error(`scene.json responded with HTTP ${res.status}`);
     const data = await res.json();
+    if (USE_8K_TILES) {
+      const tr = await fetch('../../conformance/fixtures/panorama-8k/descriptors/media.live.json');
+      if (!tr.ok) throw new Error(`8K tile descriptor responded with HTTP ${tr.status}`);
+      data.media[0].tiles = (await tr.json()).tiles;
+    }
     for (const m of data.media || []) {
       if (m.descriptor) {
         const dres = await fetch(m.descriptor);
