@@ -181,7 +181,8 @@ const Scene = {
       document.getElementById('scene-id').textContent = 'SCENE · ' + (data.media[0].id || '001').toUpperCase();
 
       const media = data.media[0];
-      const usesTiles = !!media.sources;
+      const USE_CROP_TILES = false; // crop tiles 404 on ImageKit; keep off until real tiles exist
+      const usesTiles = USE_CROP_TILES && !!media.sources;
 
       psv = new Viewer({
         container: document.getElementById('psv'),
@@ -194,7 +195,7 @@ const Scene = {
               }),
               tileUrl: makeTileUrl(media.sources),
             }
-          : media.src,
+          : (media.sources?.full ?? media.src),
         navbar: false,
         plugins: [MarkersPlugin],
         touchmoveTwoFingers: false,
