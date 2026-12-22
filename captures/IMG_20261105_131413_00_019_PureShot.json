@@ -1,0 +1,23 @@
+{
+  "specVersion": "0.4",
+  "id": "media.main",
+  "type": "panorama",
+  "capture": "IMG_20261105_131413_00_019_PureShot",
+  "tiles": {
+    "base": "https://ik.imagekit.io/jydzbhzdv/panorama-8k/IMG_20261105_131413_00_019_PureShot/base.jpg",
+    "levels": [
+      {
+        "tier": "8k",
+        "zoomRange": [
+          0,
+          100
+        ],
+        "width": 8192,
+        "height": 4096,
+        "cols": 16,
+        "rows": 8,
+        "path": "https://ik.imagekit.io/jydzbhzdv/panorama-8k/IMG_20261105_131413_00_019_PureShot/tiles/{row}_{col}.jpg"
+      }
+    ]
+  }
+}
