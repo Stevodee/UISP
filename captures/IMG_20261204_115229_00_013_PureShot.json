@@ -12,8 +12,8 @@
           0,
           100
         ],
-        "width": 8192,
-        "height": 4096,
+        "width": 11968,
+        "height": 5984,
         "cols": 16,
         "rows": 8,
         "path": "https://ik.imagekit.io/jydzbhzdv/panorama-8k/IMG_20261204_115229_00_013_PureShot/tiles/{row}_{col}.jpg"
