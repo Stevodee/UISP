@@ -1,0 +1,29 @@
+{
+  "specVersion": "0.4",
+  "id": "IMG_20261204_121421_00_018",
+  "title": "Scene 018 (12:14:21)",
+  "description": "",
+  "media": {
+    "type": "panorama",
+    "descriptor": "../../../captures/IMG_20261204_121421_00_018.json"
+  },
+  "objects": [],
+  "links": [
+    {
+      "id": "link_prev",
+      "target": {
+        "type": "scene",
+        "id": "IMG_20261204_121318_00_017"
+      },
+      "returnable": true
+    },
+    {
+      "id": "link_next",
+      "target": {
+        "type": "scene",
+        "id": "IMG_20261204_121725_00_019"
+      },
+      "returnable": true
+    }
+  ]
+}
