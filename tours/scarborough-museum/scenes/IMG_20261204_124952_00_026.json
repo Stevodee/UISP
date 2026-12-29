@@ -1,0 +1,18 @@
+{
+  "specVersion": "0.4",
+  "id": "IMG_20261204_124952_00_026",
+  "title": "Final interior, Cornell House",
+  "description": "",
+  "media": {
+    "type": "panorama",
+    "descriptor": "../../../captures/IMG_20261204_124952_00_026.json"
+  },
+  "objects": [],
+  "links": [
+    {
+      "id": "link_025",
+      "target": { "type": "scene", "id": "IMG_20261204_122554_00_025" },
+      "returnable": true
+    }
+  ]
+}

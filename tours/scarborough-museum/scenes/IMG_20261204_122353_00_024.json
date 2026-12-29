@@ -1,0 +1,23 @@
+{
+  "specVersion": "0.4",
+  "id": "IMG_20261204_122353_00_024",
+  "title": "Upstairs, Cornell House",
+  "description": "",
+  "media": {
+    "type": "panorama",
+    "descriptor": "../../../captures/IMG_20261204_122353_00_024.json"
+  },
+  "objects": [],
+  "links": [
+    {
+      "id": "link_023",
+      "target": { "type": "scene", "id": "IMG_20261204_122251_00_023" },
+      "returnable": true
+    },
+    {
+      "id": "link_025",
+      "target": { "type": "scene", "id": "IMG_20261204_122554_00_025" },
+      "returnable": true
+    }
+  ]
+}
