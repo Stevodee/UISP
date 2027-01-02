@@ -13,7 +13,7 @@
   p.note { font-size: 1rem; opacity: .75; margin: 0 0 1rem; }
   .item { display: block; padding: 1rem; margin: .6rem 0; border-radius: 10px;
           background: #22201a; color: inherit; text-decoration: none; border: 1px solid #3a352b; }
-  .item:active, .item:focus { border-color: #d9a441; outline: none; }
+  a.item:active, a.item:focus { border-color: #d9a441; outline: none; }
   .name { font-weight: 600; font-size: 1.05rem; display: block; }
   .url { font-size: .85rem; word-break: break-all; opacity: .75; display: block; margin-top: .25rem; }
   .status { display: inline-block; font-size: .8rem; padding: .15rem .5rem; border-radius: 999px; margin-top: .4rem; }
@@ -21,13 +21,15 @@
   .fail { background: #5a1f1f; color: #f5d0d0; }
   .local { background: #2b2f3a; color: #cdd5e6; }
   .info { background: #3a352b; color: #eadcc0; }
+  .todo { background: #4a3d12; color: #f3e3a8; }
+  .closed { background: #2e2e2e; color: #bdbdbd; }
   footer { font-size: .9rem; opacity: .6; margin-top: 2.5rem; }
 </style>
 </head>
 <body>
 <main>
   <h1>Active URLs</h1>
-  <p class="note">Status is updated by hand. Last checked: 18 December 2026.</p>
+  <p class="note">Status is updated by hand. Last checked: 31 December 2026.</p>
 
   <h2>Repositories</h2>
   <a class="item" href="https://github.com/Stevodee/UISP">
@@ -41,34 +43,83 @@
     <span class="status info">source</span>
   </a>
 
+  <h2>UISP docs</h2>
+  <a class="item" href="https://github.com/Stevodee/UISP/blob/main/docs/SCENE_SPEC.md">
+    <span class="name">Scene specification 0.4</span>
+    <span class="url">github.com/Stevodee/UISP/blob/main/docs/SCENE_SPEC.md</span>
+    <span class="status info">spec</span>
+  </a>
+  <a class="item" href="https://github.com/Stevodee/UISP/blob/main/docs/RENDERER_CONTRACT.md">
+    <span class="name">Renderer contract 0.2</span>
+    <span class="url">github.com/Stevodee/UISP/blob/main/docs/RENDERER_CONTRACT.md</span>
+    <span class="status info">spec</span>
+  </a>
+  <a class="item" href="https://github.com/Stevodee/UISP/blob/main/docs/THEME_SPEC.md">
+    <span class="name">Theme specification 0.1</span>
+    <span class="url">github.com/Stevodee/UISP/blob/main/docs/THEME_SPEC.md</span>
+    <span class="status info">spec</span>
+  </a>
+
   <h2>Live pages</h2>
   <a class="item" href="https://stevodee.github.io/UISP/examples/panorama/viewer-panorama.html">
     <span class="name">Panorama viewer (live)</span>
     <span class="url">stevodee.github.io/UISP/examples/panorama/viewer-panorama.html</span>
-    <span class="status ok">loads first image</span>
+    <span class="status ok">loads 8K tiles</span>
+  </a>
+  <a class="item" href="https://stevodee.github.io/UISP/examples/panorama/viewer-panorama.html?capture=scar-026">
+    <span class="name">Scarborough Museum, final interior (026)</span>
+    <span class="url">…viewer-panorama.html?capture=scar-026</span>
+    <span class="status info">any capture name works in ?capture=</span>
   </a>
   <a class="item" href="https://stevodee.github.io/UISP/portal/">
     <span class="name">This portal</span>
     <span class="url">stevodee.github.io/UISP/portal/</span>
     <span class="status info">this page</span>
   </a>
+  <div class="item">
+    <span class="name">Pictureality live site</span>
+    <span class="url">URL needed</span>
+    <span class="status todo">not yet added</span>
+  </div>
+  <div class="item">
+    <span class="name">Desk Noir demo</span>
+    <span class="url">URL needed</span>
+    <span class="status todo">not yet added</span>
+  </div>
+  <div class="item">
+    <span class="name">Montgomery's Inn tour</span>
+    <span class="url">not yet built</span>
+    <span class="status todo">scene files not yet written</span>
+  </div>
+
+  <h2>Tests</h2>
+  <div class="item">
+    <span class="name">Partials test</span>
+    <span class="url">URL needed</span>
+    <span class="status todo">not yet added</span>
+  </div>
 
   <h2>Image hosting (ImageKit)</h2>
-  <a class="item" href="https://ik.imagekit.io/jydzbhzdv/3840x1920/IMG_20260913_233615_00_021_PureShot.jpg">
-    <span class="name">Full panorama (original)</span>
-    <span class="url">ik.imagekit.io/jydzbhzdv/3840x1920/IMG_20260913_233615_00_021_PureShot.jpg</span>
-    <span class="status ok">200</span>
+  <a class="item" href="https://ik.imagekit.io/jydzbhzdv/panorama-8k/IMG_20261204_124952_00_026/base.jpg">
+    <span class="name">Scarborough 026 base image (960x480)</span>
+    <span class="url">ik.imagekit.io/jydzbhzdv/panorama-8k/IMG_20261204_124952_00_026/base.jpg</span>
+    <span class="status info">not checked yet</span>
   </a>
-  <a class="item" href="https://ik.imagekit.io/jydzbhzdv/3840x1920/IMG_20260913_233615_00_021_PureShot.jpg?tr=w-960,h-480">
-    <span class="name">Resize w-960 (thumb source)</span>
-    <span class="url">…PureShot.jpg?tr=w-960,h-480</span>
-    <span class="status ok">200</span>
+  <a class="item" href="https://ik.imagekit.io/jydzbhzdv/panorama-8k/IMG_20261204_124952_00_026/tiles/0_0.jpg">
+    <span class="name">Scarborough 026 tile 0,0 (8K tier)</span>
+    <span class="url">…panorama-8k/IMG_20261204_124952_00_026/tiles/0_0.jpg</span>
+    <span class="status info">not checked yet</span>
   </a>
-  <a class="item" href="https://ik.imagekit.io/jydzbhzdv/3840x1920/IMG_20260913_233615_00_021_PureShot.jpg?tr=w-480,h-480,cm-extract,x-0,y-0">
-    <span class="name">Crop tile 0,0 (full tier)</span>
+  <a class="item" href="https://ik.imagekit.io/jydzbhzdv/panorama-8k/IMG_20261106_123041_00_049_PureShot/base.jpg">
+    <span class="name">Montgomery 049 base image (960x480)</span>
+    <span class="url">…panorama-8k/IMG_20261106_123041_00_049_PureShot/base.jpg</span>
+    <span class="status info">not checked yet</span>
+  </a>
+  <div class="item">
+    <span class="name">Crop tile 0,0 (old crop method)</span>
     <span class="url">…PureShot.jpg?tr=w-480,h-480,cm-extract,x-0,y-0</span>
-    <span class="status fail">404</span>
-  </a>
+    <span class="status closed">closed: returned 404, no longer used by the live viewer</span>
+  </div>
 
   <h2>Local development (this machine only)</h2>
   <div class="item">
