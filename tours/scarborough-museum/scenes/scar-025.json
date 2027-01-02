@@ -1,0 +1,29 @@
+{
+  "specVersion": "0.4",
+  "id": "scar-025",
+  "title": "Upstairs landing, Cornell House",
+  "description": "The upstairs landing was a home workroom for sewing, mending and repurposing fabric. A foot-powered treadle sewing machine, patented in 1890, stands here. The bedrooms on this floor were heated by a grate connected to a cast iron stove on the first floor.",
+  "media": {
+    "type": "panorama",
+    "descriptor": "../../../captures/scar-025.json"
+  },
+  "objects": [],
+  "links": [
+    {
+      "id": "link_024",
+      "target": {
+        "type": "scene",
+        "id": "scar-024"
+      },
+      "returnable": true
+    },
+    {
+      "id": "link_026",
+      "target": {
+        "type": "scene",
+        "id": "scar-026"
+      },
+      "returnable": true
+    }
+  ]
+}

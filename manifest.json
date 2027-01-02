@@ -1,0 +1,941 @@
+{
+  "specVersion": "0.4",
+  "base": "https://ik.imagekit.io/jydzbhzdv/panorama-8k/",
+  "captures": [
+    {
+      "id": "IMG_20261204_114156_00_001_PureShot",
+      "sceneId": "IMG_20261204_114156_00_001",
+      "tours": [
+        "scarborough-museum"
+      ],
+      "source": "IMG_20261204_114156_00_001_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-12-04T16:41:56Z",
+      "floor": "exterior",
+      "space": "exterior",
+      "descriptor": "captures/scar-001.json",
+      "imagekitFolder": "panorama-8k/IMG_20261204_114156_00_001_PureShot/",
+      "text": null,
+      "shortId": "scar-001"
+    },
+    {
+      "id": "IMG_20261204_114337_00_005_PureShot",
+      "sceneId": "IMG_20261204_114337_00_005",
+      "tours": [
+        "scarborough-museum"
+      ],
+      "source": "IMG_20261204_114337_00_005_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-12-04T16:43:37Z",
+      "floor": "exterior",
+      "space": "exterior",
+      "descriptor": "captures/scar-005.json",
+      "imagekitFolder": "panorama-8k/IMG_20261204_114337_00_005_PureShot/",
+      "text": null,
+      "shortId": "scar-005"
+    },
+    {
+      "id": "IMG_20261204_114425_00_006_PureShot",
+      "sceneId": "IMG_20261204_114425_00_006",
+      "tours": [
+        "scarborough-museum"
+      ],
+      "source": "IMG_20261204_114425_00_006_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-12-04T16:44:25Z",
+      "floor": "exterior",
+      "space": "exterior",
+      "descriptor": "captures/scar-006.json",
+      "imagekitFolder": "panorama-8k/IMG_20261204_114425_00_006_PureShot/",
+      "text": null,
+      "shortId": "scar-006"
+    },
+    {
+      "id": "IMG_20261204_114501_00_007_PureShot",
+      "sceneId": "IMG_20261204_114501_00_007",
+      "tours": [
+        "scarborough-museum"
+      ],
+      "source": "IMG_20261204_114501_00_007_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-12-04T16:45:01Z",
+      "floor": "exterior",
+      "space": "exterior",
+      "descriptor": "captures/scar-007.json",
+      "imagekitFolder": "panorama-8k/IMG_20261204_114501_00_007_PureShot/",
+      "text": null,
+      "shortId": "scar-007"
+    },
+    {
+      "id": "IMG_20261204_114530_00_008_PureShot",
+      "sceneId": "IMG_20261204_114530_00_008",
+      "tours": [
+        "scarborough-museum"
+      ],
+      "source": "IMG_20261204_114530_00_008_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-12-04T16:45:30Z",
+      "floor": "exterior",
+      "space": "exterior",
+      "descriptor": "captures/scar-008.json",
+      "imagekitFolder": "panorama-8k/IMG_20261204_114530_00_008_PureShot/",
+      "text": null,
+      "shortId": "scar-008"
+    },
+    {
+      "id": "IMG_20261204_114600_00_009_PureShot",
+      "sceneId": "IMG_20261204_114600_00_009",
+      "tours": [
+        "scarborough-museum"
+      ],
+      "source": "IMG_20261204_114600_00_009_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-12-04T16:46:00Z",
+      "floor": "exterior",
+      "space": "barn",
+      "descriptor": "captures/scar-009.json",
+      "imagekitFolder": "panorama-8k/IMG_20261204_114600_00_009_PureShot/",
+      "text": null,
+      "shortId": "scar-009"
+    },
+    {
+      "id": "IMG_20261204_114700_00_010_PureShot",
+      "sceneId": "IMG_20261204_114700_00_010",
+      "tours": [
+        "scarborough-museum"
+      ],
+      "source": "IMG_20261204_114700_00_010_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-12-04T16:47:00Z",
+      "floor": "exterior",
+      "space": "exterior",
+      "descriptor": "captures/scar-010.json",
+      "imagekitFolder": "panorama-8k/IMG_20261204_114700_00_010_PureShot/",
+      "text": null,
+      "shortId": "scar-010"
+    },
+    {
+      "id": "IMG_20261204_114759_00_011_PureShot",
+      "sceneId": "IMG_20261204_114759_00_011",
+      "tours": [
+        "scarborough-museum"
+      ],
+      "source": "IMG_20261204_114759_00_011_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-12-04T16:47:59Z",
+      "floor": "exterior",
+      "space": "exterior",
+      "descriptor": "captures/scar-011.json",
+      "imagekitFolder": "panorama-8k/IMG_20261204_114759_00_011_PureShot/",
+      "text": null,
+      "shortId": "scar-011"
+    },
+    {
+      "id": "IMG_20261204_114914_00_012_PureShot",
+      "sceneId": "IMG_20261204_114914_00_012",
+      "tours": [
+        "scarborough-museum"
+      ],
+      "source": "IMG_20261204_114914_00_012_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-12-04T16:49:14Z",
+      "floor": "exterior",
+      "space": "exterior",
+      "descriptor": "captures/scar-012.json",
+      "imagekitFolder": "panorama-8k/IMG_20261204_114914_00_012_PureShot/",
+      "text": null,
+      "shortId": "scar-012"
+    },
+    {
+      "id": "IMG_20261204_115229_00_013_PureShot",
+      "sceneId": "IMG_20261204_115229_00_013",
+      "tours": [
+        "scarborough-museum"
+      ],
+      "source": "IMG_20261204_115229_00_013_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-12-04T16:52:29Z",
+      "floor": "exterior",
+      "space": "cabin",
+      "descriptor": "captures/scar-013.json",
+      "imagekitFolder": "panorama-8k/IMG_20261204_115229_00_013_PureShot/",
+      "text": null,
+      "shortId": "scar-013"
+    },
+    {
+      "id": "IMG_20261204_115311_00_014_PureShot",
+      "sceneId": "IMG_20261204_115311_00_014",
+      "tours": [
+        "scarborough-museum"
+      ],
+      "source": "IMG_20261204_115311_00_014_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-12-04T16:53:11Z",
+      "floor": "exterior",
+      "space": "cabin bedroom (master)",
+      "descriptor": "captures/scar-014.json",
+      "imagekitFolder": "panorama-8k/IMG_20261204_115311_00_014_PureShot/",
+      "text": null,
+      "shortId": "scar-014"
+    },
+    {
+      "id": "IMG_20261204_115411_00_015_PureShot",
+      "sceneId": "IMG_20261204_115411_00_015",
+      "tours": [
+        "scarborough-museum"
+      ],
+      "source": "IMG_20261204_115411_00_015_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-12-04T16:54:11Z",
+      "floor": "exterior",
+      "space": "cabin bedroom",
+      "descriptor": "captures/scar-015.json",
+      "imagekitFolder": "panorama-8k/IMG_20261204_115411_00_015_PureShot/",
+      "text": null,
+      "shortId": "scar-015"
+    },
+    {
+      "id": "IMG_20261204_115618_00_016_PureShot",
+      "sceneId": "IMG_20261204_115618_00_016",
+      "tours": [
+        "scarborough-museum"
+      ],
+      "source": "IMG_20261204_115618_00_016_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-12-04T16:56:18Z",
+      "floor": "exterior",
+      "space": "exterior",
+      "descriptor": "captures/scar-016.json",
+      "imagekitFolder": "panorama-8k/IMG_20261204_115618_00_016_PureShot/",
+      "text": null,
+      "shortId": "scar-016"
+    },
+    {
+      "id": "IMG_20261204_121318_00_017_PureShot",
+      "sceneId": "IMG_20261204_121318_00_017",
+      "tours": [
+        "scarborough-museum"
+      ],
+      "source": "IMG_20261204_121318_00_017_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-12-04T17:13:18Z",
+      "floor": "main",
+      "space": "living room",
+      "descriptor": "captures/scar-017.json",
+      "imagekitFolder": "panorama-8k/IMG_20261204_121318_00_017_PureShot/",
+      "text": null,
+      "shortId": "scar-017"
+    },
+    {
+      "id": "IMG_20261204_121421_00_018_PureShot",
+      "sceneId": "IMG_20261204_121421_00_018",
+      "tours": [
+        "scarborough-museum"
+      ],
+      "source": "IMG_20261204_121421_00_018_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-12-04T17:14:21Z",
+      "floor": "main",
+      "space": "dining room",
+      "descriptor": "captures/scar-018.json",
+      "imagekitFolder": "panorama-8k/IMG_20261204_121421_00_018_PureShot/",
+      "text": null,
+      "shortId": "scar-018"
+    },
+    {
+      "id": "IMG_20261204_121725_00_019_PureShot",
+      "sceneId": "IMG_20261204_121725_00_019",
+      "tours": [
+        "scarborough-museum"
+      ],
+      "source": "IMG_20261204_121725_00_019_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-12-04T17:17:25Z",
+      "floor": "main",
+      "space": "dining, parlour, pantry or music room (unconfirmed)",
+      "descriptor": "captures/scar-019.json",
+      "imagekitFolder": "panorama-8k/IMG_20261204_121725_00_019_PureShot/",
+      "text": null,
+      "shortId": "scar-019"
+    },
+    {
+      "id": "IMG_20261204_121930_00_020_PureShot",
+      "sceneId": "IMG_20261204_121930_00_020",
+      "tours": [
+        "scarborough-museum"
+      ],
+      "source": "IMG_20261204_121930_00_020_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-12-04T17:19:30Z",
+      "floor": "main",
+      "space": "foot of the stairs (stair hall up to the second floor)",
+      "descriptor": "captures/scar-020.json",
+      "imagekitFolder": "panorama-8k/IMG_20261204_121930_00_020_PureShot/",
+      "text": null,
+      "shortId": "scar-020"
+    },
+    {
+      "id": "IMG_20261204_122117_00_021",
+      "sceneId": "IMG_20261204_122117_00_021",
+      "tours": [
+        "scarborough-museum"
+      ],
+      "source": "IMG_20261204_122117_00_021.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-12-04T17:21:17Z",
+      "floor": "upper",
+      "space": "sewing room",
+      "descriptor": "captures/scar-021.json",
+      "imagekitFolder": "panorama-8k/IMG_20261204_122117_00_021/",
+      "text": null,
+      "shortId": "scar-021"
+    },
+    {
+      "id": "IMG_20261204_122201_00_022",
+      "sceneId": "IMG_20261204_122201_00_022",
+      "tours": [
+        "scarborough-museum"
+      ],
+      "source": "IMG_20261204_122201_00_022.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-12-04T17:22:01Z",
+      "floor": "upper",
+      "space": "bedroom",
+      "descriptor": "captures/scar-022.json",
+      "imagekitFolder": "panorama-8k/IMG_20261204_122201_00_022/",
+      "text": null,
+      "shortId": "scar-022"
+    },
+    {
+      "id": "IMG_20261204_122251_00_023",
+      "sceneId": "IMG_20261204_122251_00_023",
+      "tours": [
+        "scarborough-museum"
+      ],
+      "source": "IMG_20261204_122251_00_023.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-12-04T17:22:51Z",
+      "floor": "upper",
+      "space": "utility room",
+      "descriptor": "captures/scar-023.json",
+      "imagekitFolder": "panorama-8k/IMG_20261204_122251_00_023/",
+      "text": null,
+      "shortId": "scar-023"
+    },
+    {
+      "id": "IMG_20261204_122353_00_024",
+      "sceneId": "IMG_20261204_122353_00_024",
+      "tours": [
+        "scarborough-museum"
+      ],
+      "source": "IMG_20261204_122353_00_024.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-12-04T17:23:53Z",
+      "floor": "upper",
+      "space": "bedroom (gil bed)",
+      "descriptor": "captures/scar-024.json",
+      "imagekitFolder": "panorama-8k/IMG_20261204_122353_00_024/",
+      "text": null,
+      "shortId": "scar-024"
+    },
+    {
+      "id": "IMG_20261204_122554_00_025",
+      "sceneId": "IMG_20261204_122554_00_025",
+      "tours": [
+        "scarborough-museum"
+      ],
+      "source": "IMG_20261204_122554_00_025.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-12-04T17:25:54Z",
+      "floor": "upper",
+      "space": "landing and master bedroom",
+      "descriptor": "captures/scar-025.json",
+      "imagekitFolder": "panorama-8k/IMG_20261204_122554_00_025/",
+      "text": null,
+      "shortId": "scar-025"
+    },
+    {
+      "id": "IMG_20261204_124952_00_026",
+      "sceneId": "IMG_20261204_124952_00_026",
+      "tours": [
+        "scarborough-museum"
+      ],
+      "source": "IMG_20261204_124952_00_026.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-12-04T17:49:52Z",
+      "floor": "main",
+      "space": "kitchen (final interior)",
+      "descriptor": "captures/scar-026.json",
+      "imagekitFolder": "panorama-8k/IMG_20261204_124952_00_026/",
+      "text": null,
+      "shortId": "scar-026"
+    },
+    {
+      "id": "IMG_20261106_123041_00_049_PureShot",
+      "sceneId": "IMG_20261106_123041_00_049_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_123041_00_049_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T17:30:41Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-049.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_123041_00_049_PureShot/",
+      "text": null,
+      "shortId": "mont-049"
+    },
+    {
+      "id": "IMG_20261106_123119_00_050_PureShot",
+      "sceneId": "IMG_20261106_123119_00_050_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_123119_00_050_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T17:31:19Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-050.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_123119_00_050_PureShot/",
+      "text": null,
+      "shortId": "mont-050"
+    },
+    {
+      "id": "IMG_20261106_123219_00_051_PureShot",
+      "sceneId": "IMG_20261106_123219_00_051_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_123219_00_051_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T17:32:19Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-051.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_123219_00_051_PureShot/",
+      "text": null,
+      "shortId": "mont-051"
+    },
+    {
+      "id": "IMG_20261106_123253_00_052_PureShot",
+      "sceneId": "IMG_20261106_123253_00_052_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_123253_00_052_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T17:32:53Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-052.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_123253_00_052_PureShot/",
+      "text": null,
+      "shortId": "mont-052"
+    },
+    {
+      "id": "IMG_20261106_123540_00_053_PureShot",
+      "sceneId": "IMG_20261106_123540_00_053_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_123540_00_053_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T17:35:40Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-053.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_123540_00_053_PureShot/",
+      "text": null,
+      "shortId": "mont-053"
+    },
+    {
+      "id": "IMG_20261106_123702_00_054_PureShot",
+      "sceneId": "IMG_20261106_123702_00_054_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_123702_00_054_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T17:37:02Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-054.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_123702_00_054_PureShot/",
+      "text": null,
+      "shortId": "mont-054"
+    },
+    {
+      "id": "IMG_20261106_123758_00_055_PureShot",
+      "sceneId": "IMG_20261106_123758_00_055_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_123758_00_055_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T17:37:58Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-055.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_123758_00_055_PureShot/",
+      "text": null,
+      "shortId": "mont-055"
+    },
+    {
+      "id": "IMG_20261106_123836_00_056_PureShot",
+      "sceneId": "IMG_20261106_123836_00_056_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_123836_00_056_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T17:38:36Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-056.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_123836_00_056_PureShot/",
+      "text": null,
+      "shortId": "mont-056"
+    },
+    {
+      "id": "IMG_20261106_124224_00_057_PureShot",
+      "sceneId": "IMG_20261106_124224_00_057_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_124224_00_057_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T17:42:24Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-057.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_124224_00_057_PureShot/",
+      "text": null,
+      "shortId": "mont-057"
+    },
+    {
+      "id": "IMG_20261106_124302_00_058_PureShot",
+      "sceneId": "IMG_20261106_124302_00_058_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_124302_00_058_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T17:43:02Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-058.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_124302_00_058_PureShot/",
+      "text": null,
+      "shortId": "mont-058"
+    },
+    {
+      "id": "IMG_20261106_124334_00_059_PureShot",
+      "sceneId": "IMG_20261106_124334_00_059_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_124334_00_059_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T17:43:34Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-059.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_124334_00_059_PureShot/",
+      "text": null,
+      "shortId": "mont-059"
+    },
+    {
+      "id": "IMG_20261106_124435_00_060_PureShot",
+      "sceneId": "IMG_20261106_124435_00_060_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_124435_00_060_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T17:44:35Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-060.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_124435_00_060_PureShot/",
+      "text": null,
+      "shortId": "mont-060"
+    },
+    {
+      "id": "IMG_20261106_124517_00_061_PureShot",
+      "sceneId": "IMG_20261106_124517_00_061_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_124517_00_061_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T17:45:17Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-061.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_124517_00_061_PureShot/",
+      "text": null,
+      "shortId": "mont-061"
+    },
+    {
+      "id": "IMG_20261106_124611_00_062_PureShot",
+      "sceneId": "IMG_20261106_124611_00_062_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_124611_00_062_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T17:46:11Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-062.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_124611_00_062_PureShot/",
+      "text": null,
+      "shortId": "mont-062"
+    },
+    {
+      "id": "IMG_20261106_124645_00_063_PureShot",
+      "sceneId": "IMG_20261106_124645_00_063_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_124645_00_063_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T17:46:45Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-063.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_124645_00_063_PureShot/",
+      "text": null,
+      "shortId": "mont-063"
+    },
+    {
+      "id": "IMG_20261106_124726_00_064_PureShot",
+      "sceneId": "IMG_20261106_124726_00_064_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_124726_00_064_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T17:47:26Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-064.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_124726_00_064_PureShot/",
+      "text": null,
+      "shortId": "mont-064"
+    },
+    {
+      "id": "IMG_20261106_124801_00_065_PureShot",
+      "sceneId": "IMG_20261106_124801_00_065_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_124801_00_065_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T17:48:01Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-065.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_124801_00_065_PureShot/",
+      "text": null,
+      "shortId": "mont-065"
+    },
+    {
+      "id": "IMG_20261106_125019_00_066_PureShot",
+      "sceneId": "IMG_20261106_125019_00_066_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_125019_00_066_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T17:50:19Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-066.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_125019_00_066_PureShot/",
+      "text": null,
+      "shortId": "mont-066"
+    },
+    {
+      "id": "IMG_20261106_125104_00_067_PureShot",
+      "sceneId": "IMG_20261106_125104_00_067_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_125104_00_067_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T17:51:04Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-067.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_125104_00_067_PureShot/",
+      "text": null,
+      "shortId": "mont-067"
+    },
+    {
+      "id": "IMG_20261106_125149_00_068_PureShot",
+      "sceneId": "IMG_20261106_125149_00_068_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_125149_00_068_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T17:51:49Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-068.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_125149_00_068_PureShot/",
+      "text": null,
+      "shortId": "mont-068"
+    },
+    {
+      "id": "IMG_20261106_125227_00_069_PureShot",
+      "sceneId": "IMG_20261106_125227_00_069_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_125227_00_069_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T17:52:27Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-069.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_125227_00_069_PureShot/",
+      "text": null,
+      "shortId": "mont-069"
+    },
+    {
+      "id": "IMG_20261106_125711_00_070_PureShot",
+      "sceneId": "IMG_20261106_125711_00_070_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_125711_00_070_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T17:57:11Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-070.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_125711_00_070_PureShot/",
+      "text": null,
+      "shortId": "mont-070"
+    },
+    {
+      "id": "IMG_20261106_130048_00_071_PureShot",
+      "sceneId": "IMG_20261106_130048_00_071_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_130048_00_071_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T18:00:48Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-071.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_130048_00_071_PureShot/",
+      "text": null,
+      "shortId": "mont-071"
+    },
+    {
+      "id": "IMG_20261106_130449_00_072_PureShot",
+      "sceneId": "IMG_20261106_130449_00_072_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_130449_00_072_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T18:04:49Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-072.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_130449_00_072_PureShot/",
+      "text": null,
+      "shortId": "mont-072"
+    },
+    {
+      "id": "IMG_20261106_130605_00_073_PureShot",
+      "sceneId": "IMG_20261106_130605_00_073_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_130605_00_073_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T18:06:05Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-073.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_130605_00_073_PureShot/",
+      "text": null,
+      "shortId": "mont-073"
+    },
+    {
+      "id": "IMG_20261106_130725_00_074_PureShot",
+      "sceneId": "IMG_20261106_130725_00_074_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_130725_00_074_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T18:07:25Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-074.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_130725_00_074_PureShot/",
+      "text": null,
+      "shortId": "mont-074"
+    },
+    {
+      "id": "IMG_20261106_130845_00_075_PureShot",
+      "sceneId": "IMG_20261106_130845_00_075_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_130845_00_075_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T18:08:45Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-075.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_130845_00_075_PureShot/",
+      "text": null,
+      "shortId": "mont-075"
+    },
+    {
+      "id": "IMG_20261106_131034_00_076_PureShot",
+      "sceneId": "IMG_20261106_131034_00_076_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_131034_00_076_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T18:10:34Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-076.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_131034_00_076_PureShot/",
+      "text": null,
+      "shortId": "mont-076"
+    },
+    {
+      "id": "IMG_20261106_131129_00_077_PureShot",
+      "sceneId": "IMG_20261106_131129_00_077_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_131129_00_077_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T18:11:29Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-077.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_131129_00_077_PureShot/",
+      "text": null,
+      "shortId": "mont-077"
+    },
+    {
+      "id": "IMG_20261106_131300_00_078_PureShot",
+      "sceneId": "IMG_20261106_131300_00_078_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_131300_00_078_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T18:13:00Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-078.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_131300_00_078_PureShot/",
+      "text": null,
+      "shortId": "mont-078"
+    },
+    {
+      "id": "IMG_20261106_131405_00_079_PureShot",
+      "sceneId": "IMG_20261106_131405_00_079_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_131405_00_079_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T18:14:05Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-079.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_131405_00_079_PureShot/",
+      "text": null,
+      "shortId": "mont-079"
+    },
+    {
+      "id": "IMG_20261106_131452_00_080_PureShot",
+      "sceneId": "IMG_20261106_131452_00_080_PureShot",
+      "tours": [
+        "montgomery-inn"
+      ],
+      "source": "IMG_20261106_131452_00_080_PureShot.jpg",
+      "width": 11968,
+      "height": 5984,
+      "capturedUtc": "2026-11-06T18:14:52Z",
+      "floor": "unknown",
+      "space": "unknown",
+      "descriptor": "captures/mont-080.json",
+      "imagekitFolder": "panorama-8k/IMG_20261106_131452_00_080_PureShot/",
+      "text": null,
+      "shortId": "mont-080"
+    }
+  ]
+}

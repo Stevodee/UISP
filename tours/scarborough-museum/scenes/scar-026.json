@@ -1,0 +1,21 @@
+{
+  "specVersion": "0.4",
+  "id": "scar-026",
+  "title": "Final interior, Cornell House",
+  "description": "",
+  "media": {
+    "type": "panorama",
+    "descriptor": "../../../captures/scar-026.json"
+  },
+  "objects": [],
+  "links": [
+    {
+      "id": "link_025",
+      "target": {
+        "type": "scene",
+        "id": "scar-025"
+      },
+      "returnable": true
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "specVersion": "0.4",
+  "id": "scar-005",
+  "title": "Scene 005 (11:43:37)",
+  "description": "",
+  "media": {
+    "type": "panorama",
+    "descriptor": "../../../captures/scar-005.json"
+  },
+  "objects": [],
+  "links": [
+    {
+      "id": "link_prev",
+      "target": {
+        "type": "scene",
+        "id": "scar-001"
+      },
+      "returnable": true
+    },
+    {
+      "id": "link_next",
+      "target": {
+        "type": "scene",
+        "id": "scar-006"
+      },
+      "returnable": true
+    }
+  ]
+}

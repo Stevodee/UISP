@@ -403,7 +403,7 @@ async function init(){
     if (USE_8K_TILES) {
       const capName = new URLSearchParams(location.search).get('capture');
       if (capName !== null) {
-        if (!/^[A-Za-z0-9_]+$/.test(capName)) throw new Error('capture name has invalid characters');
+        if (!/^[A-Za-z0-9_-]+$/.test(capName)) throw new Error('capture name has invalid characters');
         const cr = await fetch(`../../captures/${capName}.json`);
         if (!cr.ok) throw new Error(`capture ${capName} responded with HTTP ${cr.status}`);
         data.media[0].tiles = (await cr.json()).tiles;
